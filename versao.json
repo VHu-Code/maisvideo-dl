@@ -1,7 +1,7 @@
 {
-  "versao": "1.4.0",
-  "mensagem": "A extensão MaisVídeo Nítido passa a funcionar junto com o programa: tudo o que ela baixa vai para as pastas do Windows (Vídeos, Músicas, Imagens e Documentos) e aparece na lista do MaisVídeo. A lista de downloads ganhou mais espaço, com o botão \"Esconder o painel\".",
-  "mensagem_en": "The MaisVídeo Nítido extension now works together with the program: everything it downloads goes to the Windows folders (Videos, Music, Pictures and Documents) and shows in the MaisVídeo list. The download list got more room, with a \"Hide the panel\" button.",
-  "url": "https://github.com/VHu-Code/maisvideo-dl/releases/download/v1.4.0/MaisVideo_Instalador.exe",
-  "sha256": "5fa3341dacf09a27a5688f27eceb25f000d8ada8b3bf5d07baed4f736551ba8a"
+  "versao": "1.4.1",
+  "mensagem": "A bolinha azul nas redes sociais agora pergunta o formato antes de mandar: vídeo na melhor qualidade, 1080p, 720p, 480p ou só o áudio (MP3). A última escolha fica marcada. O painel da extensão e o botão direito também ganharam a escolha do formato.",
+  "mensagem_en": "The blue button on social networks now asks for the format before sending: best quality video, 1080p, 720p, 480p or audio only (MP3). Your last choice stays selected. The extension panel and the right-click menu also let you pick the format.",
+  "url": "https://github.com/VHu-Code/maisvideo-dl/releases/download/v1.4.1/MaisVideo_Instalador.exe",
+  "sha256": "6f188c44e45ea188ed919cd4045cfdb4f4f20ef18d892b996f10ac804b892db6"
 }
