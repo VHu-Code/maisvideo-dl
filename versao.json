@@ -1,7 +1,7 @@
 {
-  "versao": "1.4.1",
-  "mensagem": "A bolinha azul nas redes sociais agora pergunta o formato antes de mandar: vídeo na melhor qualidade, 1080p, 720p, 480p ou só o áudio (MP3). A última escolha fica marcada. O painel da extensão e o botão direito também ganharam a escolha do formato.",
-  "mensagem_en": "The blue button on social networks now asks for the format before sending: best quality video, 1080p, 720p, 480p or audio only (MP3). Your last choice stays selected. The extension panel and the right-click menu also let you pick the format.",
-  "url": "https://github.com/VHu-Code/maisvideo-dl/releases/download/v1.4.1/MaisVideo_Instalador.exe",
-  "sha256": "6f188c44e45ea188ed919cd4045cfdb4f4f20ef18d892b996f10ac804b892db6"
+  "versao": "1.4.2",
+  "mensagem": "Links diretos de qualquer tipo de arquivo agora são aceitos: vídeo, música, imagem, documento, ZIP e outros, com pausa e continuação. A extensão também mostra músicas e outros arquivos da página.",
+  "mensagem_en": "Direct links to any kind of file are now accepted: video, music, images, documents, ZIP and more, with pause and resume. The extension also lists music and other files from the page.",
+  "url": "https://github.com/VHu-Code/maisvideo-dl/releases/download/v1.4.2/MaisVideo_Instalador.exe",
+  "sha256": "e9ee9aa655d0092ed18374750d7e2e91fa46b5275fa4c5ea00a34636cf0d8166"
 }
